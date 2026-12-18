@@ -1,0 +1,42 @@
+[2026-12-17 06:55:42] ErrorException: Undefined array key 0 in /private/tmp/schema_test.php:34
+#0 /private/tmp/schema_test.php(34): App\Core\ErrorHandler::{closure:App\Core\ErrorHandler::register():44}(2, 'Undefined array...', '/private/tmp/sc...', 34)
+#1 {main}
+[2026-12-17 06:59:57] RuntimeException: 请通过后台页面的操作按钮执行该动作（不支持的请求方式）。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php:25
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/AuthController.php(73): App\Core\Controller->requirePost()
+#1 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\AuthController->logout()
+#2 {main}
+[2026-12-17 07:04:42] RuntimeException: ID 为 1 的超级管理员账号受系统保护，不能执行「封号」。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php:103
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(202): App\Core\Controller->assertNotSuperAdmin(1, '\xE5\xB0\x81\xE5\x8F\xB7')
+#1 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->ban()
+#2 {main}
+[2026-12-17 07:04:42] RuntimeException: ID 为 1 的超级管理员账号受系统保护，不能执行「禁言」。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php:103
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(246): App\Core\Controller->assertNotSuperAdmin(1, '\xE7\xA6\x81\xE8\xA8\x80')
+#1 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->mute()
+#2 {main}
+[2026-12-17 07:04:42] RuntimeException: ID 为 1 的超级管理员账号受系统保护，不能执行「封号」。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php:103
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(202): App\Core\Controller->assertNotSuperAdmin(1, '\xE5\xB0\x81\xE5\x8F\xB7')
+#1 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->ban()
+#2 {main}
+[2026-12-17 07:06:18] RuntimeException: ID 为 1 的超级管理员账号受系统保护，不能执行「封号」。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php:103
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(202): App\Core\Controller->assertNotSuperAdmin(1, '\xE5\xB0\x81\xE5\x8F\xB7')
+#1 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->ban()
+#2 {main}
+[2026-12-17 07:13:16] RuntimeException: 页面已过期或提交来源校验未通过（CSRF），请返回刷新页面后重新提交。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Csrf.php:71
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php(28): App\Core\Csrf::mustVerify()
+#1 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(239): App\Core\Controller->requirePost()
+#2 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->mute()
+#3 {main}
+[2026-12-17 07:13:16] RuntimeException: 页面已过期或提交来源校验未通过（CSRF），请返回刷新页面后重新提交。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Csrf.php:71
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php(28): App\Core\Csrf::mustVerify()
+#1 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(195): App\Core\Controller->requirePost()
+#2 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->ban()
+#3 {main}
+[2026-12-17 07:13:16] RuntimeException: 页面已过期或提交来源校验未通过（CSRF），请返回刷新页面后重新提交。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Csrf.php:71
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php(28): App\Core\Csrf::mustVerify()
+#1 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(226): App\Core\Controller->requirePost()
+#2 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->unban()
+#3 {main}
+[2026-12-17 07:15:57] RuntimeException: ID 为 1 的超级管理员账号受系统保护，不能执行「封号」。 in /Users/jiran/Downloads/flutter/im/后端/php/app/Core/Controller.php:103
+#0 /Users/jiran/Downloads/flutter/im/后端/php/app/Controllers/UserController.php(202): App\Core\Controller->assertNotSuperAdmin(1, '\xE5\xB0\x81\xE5\x8F\xB7')
+#1 /Users/jiran/Downloads/flutter/im/后端/php/index.php(111): App\Controllers\UserController->ban()
+#2 {main}

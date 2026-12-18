@@ -1,0 +1,8 @@
+# 安装目录访问控制：向导本身可访问，安装锁与备份不应被下载
+<Files "install.lock">
+    Require all denied
+</Files>
+
+<FilesMatch "\.sql$">
+    Require all denied
+</FilesMatch>

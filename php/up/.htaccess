@@ -1,0 +1,8 @@
+# 头像目录：仅允许直接访问图片，禁止任何脚本被解析执行
+<FilesMatch "\.(php|php[0-9]|phtml|phar|cgi|pl|py|sh|asp|aspx|jsp|html?|svg)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+</IfModule>
